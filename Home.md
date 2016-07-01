@@ -14,7 +14,7 @@ https://sourceforge.net/projects/gnuwin32/files/wget/1.11.4-1/wget-1.11.4-1-setu
 
 Once they are installed, open a Command Prompt window, switch to the folder in which you would like to install GPR-O, and run
 
-`git clone https://github.com/AlainPlattner/GPR-O.git`
+`git clone https://github.com/NSGeophysics/GPR-O.git`
 
 Once the repository is cloned, switch to it
 
@@ -41,7 +41,7 @@ For Linux: If it's not already installed you can use a package manager such as a
 Once they are installed, open a Terminal window, switch to the folder in which you would 
 like to install GPR-O software, and run
 
-`git clone https://github.com/AlainPlattner/GPR-O.git`
+`git clone https://github.com/NSGeophysics/GPR-O.git`
 
 Once the repository is cloned, switch to it
 
