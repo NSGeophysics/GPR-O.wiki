@@ -32,12 +32,12 @@ In Matlab or Octave, run the setup script
 This will set up the folder structure and download some additional data files.
 
 
-# Running under Matlab
+## Running under Matlab
 After starting Matlab, switch into the GPR-O folder and run in Matlab
 
 `initialize`
 
-# Running under Octave
+## Running under Octave
 After starting Octave, switch into the GPR-O folder and run in Octave
 
 `initialize_octave`
