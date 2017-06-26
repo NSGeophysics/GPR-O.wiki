@@ -2,6 +2,8 @@
 Octave/Matlab programs for processing and plotting 2D and 3D Ground Penetrating Radar data
 Octave is freely available from https://www.gnu.org/software/octave/
 
+Supported by the National Science Foundation under grant <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=1550732">EAR-1550732</a>.
+
 Check out the documentation [GPR-O](https://github.com/NSGeophysics/GPR-O/blob/master/doc/GPR-O.pdf)
 
 ## Installation instructions
